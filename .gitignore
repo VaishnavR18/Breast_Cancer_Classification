@@ -1,0 +1,6 @@
+dataset/
+all_images/
+prepare_dataset.py
+train/
+test/
+val/
